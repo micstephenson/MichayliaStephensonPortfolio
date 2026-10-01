@@ -19,7 +19,7 @@ export default function AboutSection() {
       
       <div className="about-photo">
         <div className="photo-frame">
-          <img src="/images/me.jpg" alt="Michaylia Stephenson" />
+          <img src="/images/CartoonMe.PNG" alt="Michaylia Stephenson" />
         </div>
         <span className="photo-caption">creative mind / aspiring software engineer</span>
       </div>
