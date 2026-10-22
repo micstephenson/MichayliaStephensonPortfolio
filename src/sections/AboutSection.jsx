@@ -18,9 +18,9 @@ export default function AboutSection() {
       </div>
       
       <div className="about-photo">
-        <div className="photo-frame">
+        {/* <div className="photo-frame">
           <img src="/images/CartoonMe.PNG" alt="Michaylia Stephenson" />
-        </div>
+        </div> */}
         <span className="photo-caption">creative mind / aspiring software engineer</span>
       </div>
       {/* <div className="photo-note handwritten">more about<br />me ↓</div> */}
