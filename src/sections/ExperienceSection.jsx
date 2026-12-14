@@ -9,13 +9,6 @@ export default function ExperienceSection({ onNavigate }) {
         <h2>What<br />Am I<br /><em>Up To?</em></h2>
       </div>
       <div className="experience-cards">
-        <button className="info-card card-yellow" onClick={() => onNavigate("/experience/placement")}>
-          <span className="card-tag">currently</span>
-          <h3>Industrial<br />Placement</h3>
-          <p>Building things, learning things and figuring out what kind of developer I want to become.</p>
-          <span className="card-arrow">↗</span>
-          <span className="learn-more">Learn more</span>
-        </button>
         <button className="info-card card-white" onClick={() => onNavigate("/experience/university")}>
           <span className="card-tag">education</span>
           <h3>University<br />+ location</h3>
@@ -27,6 +20,13 @@ export default function ExperienceSection({ onNavigate }) {
           <span className="card-tag">outside code</span>
           <h3>Part Time<br />Jobs</h3>
           <p>Customer-facing experience has taught me communication, resilience and how to keep things moving.</p>
+          <span className="card-arrow">↗</span>
+          <span className="learn-more">Learn more</span>
+        </button>
+        <button className="info-card card-yellow" onClick={() => onNavigate("/experience/placement")}>
+          <span className="card-tag">previously</span>
+          <h3>Industrial<br />Placement</h3>
+          <p>Building things, learning things and figuring out what kind of developer I want to become.</p>
           <span className="card-arrow">↗</span>
           <span className="learn-more">Learn more</span>
         </button>
